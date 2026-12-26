@@ -14,7 +14,7 @@
   "license": "AGPL-3.0",
   "dependencies": {
     "@noble/ciphers": "^1.3.0",
-    "@noble/curves": "^1.9.1",
+    "@noble/curves": "^1.9.8",
     "@noble/hashes": "^1.8.0",
     "@noble/post-quantum": "^0.4.1",
     "@nymproject/sdk-full-fat": "^1.4.1",
